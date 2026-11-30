@@ -1,0 +1,60 @@
+:root {
+  --color-primary: #0658fc;
+  --color-background: #ffffff;
+  --color-background-secondary: #f4f5f6;
+  --color-background-selected: #dadce3;
+  --color-table-separator: #2b2b2b;
+
+  --color-deletion: red;
+  --color-addition: #17d155;
+
+  --color-flow-divergence: #6d0cae;
+  --color-state-divergence: #ffaa0c;
+
+  --color-font: black;
+
+  --font: "Roboto", sans-serif;
+
+
+  --color-var-name: #001080;
+  --color-var-type: #0f6f6a;
+  --color-var-string: #a31515;
+  --color-var-number: #0b7d3e;
+  --color-var-boolean: #0000cc;
+  --color-var-null: #5a5a5a;
+  --color-var-separator: #00000030;
+  --color-var-hover: #00000012;
+}
+
+:root.dark {
+  --color-background: #0c0c0c;
+  --color-background-secondary: #151515;
+  --color-background-selected: #2a2a2a;
+
+  --color-font: white;
+
+  /* Inspecteur (mode sombre : palette claire type VS Code Dark) */
+  --color-var-name: #9cdcfe;
+  --color-var-type: #4ec9b0;
+  --color-var-string: #ce9178;
+  --color-var-number: #b5cea8;
+  --color-var-boolean: #569cd6;
+  --color-var-null: #a0a0a0;
+  --color-var-separator: #ffffff26;
+  --color-var-hover: #ffffff14;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  margin: 0;
+  flex-direction: column;
+  background-color: var(--color-background);
+  color: var(--color-font);
+  font-family: var(--font);
+}
+
+#root {
+  height: 100%;
+}
