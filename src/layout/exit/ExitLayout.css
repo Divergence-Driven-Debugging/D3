@@ -1,0 +1,31 @@
+.exit-page-wrapper {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.exit-page {
+  max-width: 50vw;
+  text-align: center;
+  padding: 16px;
+  justify-content: space-between;
+}
+
+.exit-actions {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 12px;
+
+  .exit-btn-cancel {
+    color: white;
+    background-color: rgb(23, 163, 32);
+  }
+
+  .exit-btn-confirm {
+    color: white;
+    background-color: #a6190f;
+  }
+}

@@ -1,0 +1,14 @@
+.notepad-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#notepad {
+  all: initial;
+  width: 100%;
+  height: 100%;
+  resize: none;
+  color: var(--color-font);
+  font-family: var(--font);
+}
